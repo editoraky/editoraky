@@ -179,6 +179,8 @@ Backend project combining web development with AI-assisted content processing an
 
 REST backend for a freelancer marketplace with separate user roles, service offers, orders, reviews and filtering.
 
+**[↗ Live Demo](https://coderr.akin-kuelhanbey.com/)** · **[↗ Source Code](https://github.com/editoraky/coderr-backend)**
+
 `Python` · `Django` · `DRF` · `SQLite` · `REST API`
 
 ---
