@@ -189,6 +189,8 @@ REST backend for a freelancer marketplace with separate user roles, service offe
 
 Personal portfolio application built with Angular, TypeScript and SCSS using reusable components and structured frontend architecture.
 
+**[↗ Live Portfolio](https://www.akin-kuelhanbey.com/)** · **[↗ Source Code](https://github.com/editoraky/portfolio-project)**
+
 `Angular` · `TypeScript` · `SCSS`
 
 ---
