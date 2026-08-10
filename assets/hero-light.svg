@@ -1,0 +1,131 @@
+<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accent" x1="60" y1="0" x2="1140" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0969DA"/>
+      <stop offset="0.52" stop-color="#8250DF"/>
+      <stop offset="1" stop-color="#1A7F37"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F8FA"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="430" rx="24" fill="#F6F8FA"/>
+  <rect x="1" y="1" width="1198" height="428" rx="23" stroke="#D0D7DE" stroke-width="2"/>
+
+  <circle cx="1094" cy="52" r="90" fill="#0969DA" opacity="0.06" filter="url(#glow)"/>
+  <circle cx="112" cy="372" r="90" fill="#8250DF" opacity="0.05" filter="url(#glow)"/>
+
+  <g opacity="0.18" stroke="#D0D7DE">
+    <path d="M0 104H1200"/>
+    <path d="M0 208H1200"/>
+    <path d="M0 312H1200"/>
+    <path d="M200 0V430"/>
+    <path d="M400 0V430"/>
+    <path d="M600 0V430"/>
+    <path d="M800 0V430"/>
+    <path d="M1000 0V430"/>
+  </g>
+
+  <circle cx="62" cy="46" r="6" fill="#FF7B72"/>
+  <circle cx="84" cy="46" r="6" fill="#D29922"/>
+  <circle cx="106" cy="46" r="6" fill="#1A7F37"/>
+
+  <text x="1138" y="52" text-anchor="end" fill="#656D76"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="14" letter-spacing="2">
+    PROFILE // 2026
+  </text>
+
+  <text x="60" y="132" fill="#1F2328"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="64" font-weight="700" letter-spacing="-3">
+    editoraky<tspan fill="#0969DA">_</tspan>
+  </text>
+
+  <rect x="60" y="158" width="1080" height="2" rx="1" fill="url(#accent)"/>
+
+  <text x="60" y="198" fill="#24292F"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="18" font-weight="600" letter-spacing="1.2">
+    BUILDING ACROSS FRONTEND · BACKEND · APIs · DATA · AI-ASSISTED DEVELOPMENT
+  </text>
+
+  <g>
+    <rect x="60" y="234" width="336" height="112" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+
+    <text x="84" y="270" fill="#0969DA"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="14" font-weight="700" letter-spacing="2">
+      01 / STORY
+    </text>
+
+    <text x="84" y="302" fill="#1F2328"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="17" font-weight="600">
+      Journalism · Publishing
+    </text>
+
+    <text x="84" y="329" fill="#656D76"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="15">
+      Communication · Digital Media
+    </text>
+  </g>
+
+  <g>
+    <rect x="432" y="234" width="336" height="112" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+
+    <text x="456" y="270" fill="#8250DF"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="14" font-weight="700" letter-spacing="2">
+      02 / BUSINESS
+    </text>
+
+    <text x="456" y="302" fill="#1F2328"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="17" font-weight="600">
+      Marketing · Business Development
+    </text>
+
+    <text x="456" y="329" fill="#656D76"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="15">
+      International Markets · Trade Fairs
+    </text>
+  </g>
+
+  <g>
+    <rect x="804" y="234" width="336" height="112" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+
+    <text x="828" y="270" fill="#1A7F37"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="14" font-weight="700" letter-spacing="2">
+      03 / BUILD
+    </text>
+
+    <text x="828" y="302" fill="#1F2328"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="17" font-weight="600">
+      Web Development · REST APIs
+    </text>
+
+    <text x="828" y="329" fill="#656D76"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="15">
+      Data · AI-assisted Workflows
+    </text>
+  </g>
+
+  <text x="60" y="393" fill="#656D76"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="14" letter-spacing="1.5">
+    FROM STORYTELLING TO SOFTWARE — BUILDING THE NEXT CHAPTER
+  </text>
+
+  <rect x="644" y="379" width="9" height="18" fill="#0969DA"/>
+</svg>
